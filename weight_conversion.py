@@ -18,22 +18,22 @@ if planet == 1:
   print(f'Your Mercury Weight is {weight}')
 elif planet == 2:
   weight = earth_weight * 0.91
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Venus Weight is {weight}')
 elif planet == 3:
   weight = earth_weight * 0.38
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Mars Weight is {weight}')
 elif planet == 4:
   weight = earth_weight * 2.53
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Jupiter Weight is {weight}')
 elif planet == 5:
   weight = earth_weight * 1.07
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Saturn Weight is {weight}')
 elif planet == 6:
   weight = earth_weight * 0.89
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Uranus Weight is {weight}')
 elif planet == 7:
   weight = earth_weight * 1.14
-  print(f'Your Mercury Weight is {weight}')
+  print(f'Your Neptune Weight is {weight}')
 else:
   print('Invalid Number')
 
